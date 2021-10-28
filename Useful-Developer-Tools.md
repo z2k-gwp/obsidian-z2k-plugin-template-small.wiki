@@ -1,6 +1,3 @@
-
-## Some Helpful Developer's Tools
-
 ### Official Docs
 - Obsidian Docs: https://github.com/obsidianmd/obsidian-docs/tree/master/en
 - Obsidian API: 
