@@ -2,6 +2,7 @@
 - Obsidian Docs: https://github.com/obsidianmd/obsidian-docs/tree/master/en
 - Obsidian API: 
 	- Formal code: https://github.com/obsidianmd/obsidian-api
+        - Go straight to editor of the TS Code
 - Obisidian's Sample Plugin:  https://github.com/obsidianmd/obsidian-sample-plugin
 	- Readme (Plugin Dev guide): https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
 
